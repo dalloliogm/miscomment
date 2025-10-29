@@ -1,0 +1,24 @@
+# prints hello world
+print("hello World")
+
+# adds 5 and 3
+x = 5 + 3
+print(x)
+
+# loops 3 times
+for i in range(3):
+    print(i)
+
+# checks if x is greater than 10
+if x > 10:
+    print("Big number")
+
+# sets y to 42
+y = 42
+print(y)
+
+# calls the function
+def my_function():
+    print("Function called")
+
+my_function()
